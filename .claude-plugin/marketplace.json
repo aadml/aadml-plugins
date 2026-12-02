@@ -1,0 +1,9 @@
+{
+  "name": "aadml-plugins",
+  "description": "AADML's official plugin marketplace for AADML Code (and Claude Code): plugins reviewed by AADML that add skills, slash commands, agents, hooks and MCP servers.",
+  "owner": {
+    "name": "AADML",
+    "url": "https://aadml.com"
+  },
+  "plugins": []
+}
